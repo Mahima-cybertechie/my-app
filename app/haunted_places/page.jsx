@@ -52,7 +52,7 @@ export default function Places(){
         marginBottom:"3rem",
         fontSize: 30,
       }}
-      >Top 5 Haunted Places</h1>
+      >Top 6 Haunted Places</h1>
       <ul   style={{
          listStyle: "none",
          padding: "0 2rem",
