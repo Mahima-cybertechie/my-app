@@ -1,4 +1,8 @@
-export default function Places(){  const hauntedPlaces = [
+"use client";
+import { useState } from "react";
+export default function Places(){
+    const [openIndex, setOpenIndex] = useState(null);
+    const hauntedPlaces = [
     {
       name: "Salem, Massachusetts",
       image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjAdbAcEvtMPK86GQ48A4Rq0FXwtGSWIbSgQ&s",
@@ -68,12 +72,16 @@ export default function Places(){  const hauntedPlaces = [
               flexDirection: "column",
               alignItems: "center",   // centers everything horizontally
               textAlign: "center",
+              cursor: "pointer",
               //boxShadow: "0 0 10px rgba(0,0,0,0.5)",
             }}
           >
               <img
               src={place.image}
               alt={place.name}
+              onClick={() =>
+                setOpenIndex(openIndex === index ? null : index)
+                }
               style={{
                       width: "490px",
                       height: "350px",
@@ -82,8 +90,10 @@ export default function Places(){  const hauntedPlaces = [
                       borderRadius: "6px",
                     }}
   />
-            <h2 style={{ color: "#ffffff",fontSize:30, }}>{index + 1}. {place.name}</h2>
-            <p>{place.description}</p>
+            <h2 style={{ color: "#ffffff",fontSize:"1rem", }}>{index + 1}. {place.name}</h2>
+            {openIndex === index && (
+              <p style={{ fontSize: "0.85rem" }}>{place.description}</p>
+            )}
           </li>
         ))}
       </ul>
