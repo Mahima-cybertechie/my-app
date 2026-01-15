@@ -49,11 +49,17 @@ export default function Places(){  const hauntedPlaces = [
         fontSize: 30,
       }}
       >Top 5 Haunted Places</h1>
-      <ul style={{ listStyle: "none", padding: 0 }}>
+      <ul   style={{
+         listStyle: "none",
+         padding: "0 2rem",
+         display: "grid",
+         gridTemplateColumns: "repeat(3, 1fr)",
+         gap: "2rem",
+         }}>
         {hauntedPlaces.map((place, index) => (
           <li
-            key={index}
-            style={{
+              key={index}
+              style={{
               backgroundColor: "#1b1832",
               marginBottom: "2rem",
               padding: "1rem",
@@ -62,14 +68,14 @@ export default function Places(){  const hauntedPlaces = [
             }}
           >
               <img
-    src={place.image}
-    alt={place.name}
-    style={{
-      width: "140px",
-      height: "100px",
-      objectFit: "cover",
-      borderRadius: "6px",
-    }}
+              src={place.image}
+              alt={place.name}
+              style={{
+                      width: "560px",
+                      height: "400px",
+                      objectFit: "cover",
+                      borderRadius: "6px",
+                    }}
   />
             <h2 style={{ color: "#ffffff" }}>{index + 1}. {place.name}</h2>
             <p>{place.description}</p>
