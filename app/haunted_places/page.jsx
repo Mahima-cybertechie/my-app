@@ -42,8 +42,8 @@ export default function Places(){
         top: 0,
         left: 0,
         width: "100%",
-        height: "70px",
-        background: "linear-gradient(to right, #4a6fa5, #888)",
+        height: "60px",
+        background: "linear-gradient(to right, #04214a, #888)",
       }}>
       <h1 style={{
         textAlign: "center",
@@ -83,8 +83,8 @@ export default function Places(){
                 setOpenIndex(openIndex === index ? null : index)
                 }
               style={{
-                      width: "490px",
-                      height: "350px",
+                      width: "420px",
+                      height: "300px",
                       objectFit: "cover",
                       alignItems:"center",
                       borderRadius: "6px",
