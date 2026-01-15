@@ -24,6 +24,11 @@ export default function Places(){  const hauntedPlaces = [
       image:"https://cdn1.matadornetwork.com/blogs/1/2018/10/Hill-of-Crosses-in-Lithuania-under-fiery-red-skies-1200x850.jpg",
       description: "The Hill of Crosses in Lithuania holds more than 200,000 crucifixes and rosaries left by pilgrims over the past two centuries. During the day, it feels sacred. At night, locals report strange lights weaving through the crosses and faint voices carried by the wind. The scene is both beautiful and unnerving.",
     },
+    {
+      name:"Tower of London, England",
+      image:"https://www.hauntedrooms.co.uk/wp-content/uploads/2021/02/Tower-of-London-1600x1016.jpeg",
+      description:"A millennium of beheadings and betrayal is bound to lead to some ghostly hauntings. Visitors still report sightings of Anne Boleyn roaming the halls, and the ravens who claim the tower as home are one of the most photographed spectacles.",
+    }
     //https://www.vice.com/en/article/the-7-most-haunted-places-on-earth-and-why-we-keep-visiting-them/
   ];
 
