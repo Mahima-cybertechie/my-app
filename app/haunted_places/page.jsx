@@ -64,6 +64,10 @@ export default function Places(){  const hauntedPlaces = [
               marginBottom: "2rem",
               padding: "1rem",
               borderRadius: "8px",
+              display: "flex",
+              flexDirection: "column",
+              alignItems: "center",   // centers everything horizontally
+              textAlign: "center",
               //boxShadow: "0 0 10px rgba(0,0,0,0.5)",
             }}
           >
@@ -71,13 +75,14 @@ export default function Places(){  const hauntedPlaces = [
               src={place.image}
               alt={place.name}
               style={{
-                      width: "560px",
-                      height: "400px",
+                      width: "490px",
+                      height: "350px",
                       objectFit: "cover",
+                      alignItems:"center",
                       borderRadius: "6px",
                     }}
   />
-            <h2 style={{ color: "#ffffff" }}>{index + 1}. {place.name}</h2>
+            <h2 style={{ color: "#ffffff",fontSize:30, }}>{index + 1}. {place.name}</h2>
             <p>{place.description}</p>
           </li>
         ))}
