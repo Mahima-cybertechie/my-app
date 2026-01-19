@@ -89,7 +89,7 @@ export default function Equipment(){
             <p style={{ borderBottom: "1px solid #444", paddingBottom: "6px" }}><strong>How it works: </strong>{equipment.process}</p>
             <p><strong>Fun fact: </strong>{equipment.fact}</p>
             <Link
-                href={`/equipment/${equipment.name.toLowerCase().replace(/\s+/g, "-")}`}
+                href={`/ghost_equipment/${equipment.name.toLowerCase().replace(/\s+/g, "-")}`}
                 onClick={(e) => e.stopPropagation()}
                 style={{
                         color: "#7aa2ff",
