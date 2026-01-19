@@ -37,17 +37,26 @@ export default function Equipment(){  const ghostequipment = [
         fontSize: 30,
       }}
       >Ghost Equipment</h1>
-      <ul style={{ listStyle: "none", padding: 0 }}>
+      <ul style={{ 
+        listStyle: "none",
+        padding: 0,
+        display: "grid",
+        gridTemplateColumns: "repeat(3, 1fr)",
+        gap: "2rem",
+        maxWidth: "900px",   // controls how wide the whole grid is
+        margin: "0 auto",  }}>
         {ghostequipment.map((place, index) => (
           <li
             key={index}
             style={{
-              backgroundColor: "#1b1832",
-              marginBottom: "2rem",
-              padding: "1rem",
-              borderRadius: "8px",
-              //boxShadow: "0 0 10px rgba(0,0,0,0.5)",
-            }}
+                backgroundColor: "#1b1832",
+                padding: "1rem",
+                borderRadius: "8px",
+                display: "flex",
+                flexDirection: "column",
+                alignItems: "center",
+                textAlign: "center",
+                 }}
           >
               
             <h2 style={{ color: "#ffffff" }}>{place.name}</h2>
@@ -59,7 +68,7 @@ export default function Equipment(){  const ghostequipment = [
                       height: "100px",
                       objectFit: "cover",
                       borderRadius: "6px",
-                   }}
+                 }}
   />
             <p>{place.description}</p>
           </li>
