@@ -1,6 +1,8 @@
 "use client";
-
-export default function Equipment(){  const ghostequipment = [
+import { useState } from "react";
+export default function Equipment(){
+    const [openIndex, setOpenIndex] = useState(null);
+    const ghostequipment = [
     {
       name: "EMF Meter",
       image: "https://m.media-amazon.com/images/I/413ykB2kI9L.jpg",
@@ -52,7 +54,8 @@ export default function Equipment(){  const ghostequipment = [
         maxWidth: "900px",   // controls how wide the whole grid is
         margin: "0 auto",  }}>
         {ghostequipment.map((equipment, index) => (
-          <li
+          <li onClick={() =>
+    setOpenIndex(openIndex === index ? null : index)}
             key={index}
             style={{
                 backgroundColor: "#1b1832",
@@ -62,6 +65,7 @@ export default function Equipment(){  const ghostequipment = [
                 flexDirection: "column",
                 alignItems: "center",
                 textAlign: "center",
+                cursor: "pointer",
                  }}
           >
               
@@ -76,9 +80,13 @@ export default function Equipment(){  const ghostequipment = [
                       borderRadius: "6px",
                  }}
   />
+        {openIndex === index && (
+         <>
             <p>Uses: {equipment.uses}</p>
             <p>How it works: {equipment.process}</p>
             <p>Fun fact: {equipment.fact}</p>
+        </>
+            )}
           </li>
         ))}
       </ul>
