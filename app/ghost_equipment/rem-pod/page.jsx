@@ -73,7 +73,7 @@ export default function REMPodPage() {
           height: "300px",
           borderRadius: "50%",
           borderColor:"black",
-          background: "#d5431f",
+          background: "#972323",
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
