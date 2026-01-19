@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Link from "next/link";
 
 export default function Equipment(){
     const [openIndex, setOpenIndex] = useState(null);
@@ -87,6 +88,17 @@ export default function Equipment(){
             <p style={{ borderBottom: "1px solid #444", paddingBottom: "6px" }}><strong>Uses: </strong>{equipment.uses}</p>
             <p style={{ borderBottom: "1px solid #444", paddingBottom: "6px" }}><strong>How it works: </strong>{equipment.process}</p>
             <p><strong>Fun fact: </strong>{equipment.fact}</p>
+            <Link
+                href={`/equipment/${equipment.name.toLowerCase().replace(/\s+/g, "-")}`}
+                onClick={(e) => e.stopPropagation()}
+                style={{
+                        color: "#7aa2ff",
+                        fontSize: "0.9rem",
+                        textDecoration: "underline",
+                      }}
+            >
+             Explore more →
+            </Link>
         </div>
             )}
           </li>
