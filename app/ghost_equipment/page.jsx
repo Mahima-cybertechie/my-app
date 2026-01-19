@@ -69,7 +69,7 @@ export default function Equipment(){
                  }}
           >
               
-            <h2 style={{ color: "#ffffff" }}>{equipment.name}</h2>
+            <h2 style={{ color: "#ffffff",fontSize:"2rem" }}><strong>{equipment.name}</strong></h2>
             <img
              src={equipment.image}
              alt={equipment.name}
@@ -78,14 +78,15 @@ export default function Equipment(){
                       height: "100px",
                       objectFit: "cover",
                       borderRadius: "6px",
+                      marginBottom:"2rem"
                  }}
   />
         {openIndex === index && (
-         <>
-            <p>Uses: {equipment.uses}</p>
-            <p>How it works: {equipment.process}</p>
-            <p>Fun fact: {equipment.fact}</p>
-        </>
+         <div style={{ width: "100%", textAlign: "left", marginTop: "0.5rem" }}>
+            <p><strong>Uses: </strong>{equipment.uses}</p>
+            <p><strong>How it works: </strong>{equipment.process}</p>
+            <p><strong>Fun fact: </strong>{equipment.fact}</p>
+        </div>
             )}
           </li>
         ))}
