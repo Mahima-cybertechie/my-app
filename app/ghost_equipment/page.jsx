@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+
 export default function Equipment(){
     const [openIndex, setOpenIndex] = useState(null);
     const ghostequipment = [
@@ -83,8 +84,8 @@ export default function Equipment(){
   />
         {openIndex === index && (
          <div style={{ width: "100%", textAlign: "left", marginTop: "0.5rem" }}>
-            <p><strong>Uses: </strong>{equipment.uses}</p>
-            <p><strong>How it works: </strong>{equipment.process}</p>
+            <p style={{ borderBottom: "1px solid #444", paddingBottom: "6px" }}><strong>Uses: </strong>{equipment.uses}</p>
+            <p style={{ borderBottom: "1px solid #444", paddingBottom: "6px" }}><strong>How it works: </strong>{equipment.process}</p>
             <p><strong>Fun fact: </strong>{equipment.fact}</p>
         </div>
             )}
