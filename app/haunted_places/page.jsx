@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Link from "next/link";
 export default function Places(){
     const hauntedPlaces = [
     {
@@ -80,7 +81,7 @@ export default function Places(){
               //boxShadow: "0 0 10px rgba(0,0,0,0.5)",
             }}
           >
-          <Link href={`/places/${place.id}`}>
+          <Link href={`/haunted_places/${place.id}`}>
               <img
               src={place.image}
               alt={place.name}
@@ -92,7 +93,7 @@ export default function Places(){
                       borderRadius: "6px",
                       cursor: "pointer",
                     }}  />
-                </Link>
+            </Link>
             <h2 style={{ color: "#ffffff",fontSize:"1rem", }}>{index + 1}. {place.name}</h2>
           </li>
         ))}
