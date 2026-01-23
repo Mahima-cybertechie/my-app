@@ -37,7 +37,7 @@ export default function Equipment(){
         left: 0,
         width: "100%",
         height: "70px",
-        background: "linear-gradient(to right, #4a6fa5, #888)",
+        background: "linear-gradient(to bottom, #0f0d1e, #1a142e)",
       }}>
       <h1 style={{
         textAlign: "center",

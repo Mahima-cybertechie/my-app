@@ -51,7 +51,7 @@ export default function Places(){
         left: 0,
         width: "100%",
         height: "60px",
-        background: "linear-gradient(to right, #04214a, #888)",
+        background: "linear-gradient(to bottom, #0f0d1e, #1a142e)",
       }}>
       <h1 style={{
         textAlign: "center",
