@@ -58,6 +58,66 @@ export default function Salem() {
         over a million visitors each year. The Witch House and the Salem Witch Trials Memorial
         remain must-see landmarks for those curious about its haunted history.
       </p>
+
+      {/* Origins Section */}
+      <h2 style={{ marginTop: "2.5rem", fontSize: "1.8rem", fontFamily: "'Playfair Display', serif" }}>
+        Origins
+      </h2>
+      <p
+        style={{
+          marginTop: "1rem",
+          lineHeight: "2",
+          maxWidth: "900px",
+          fontSize: "1.15rem",
+          color: "#eee",
+          padding: "0 1rem",
+          textAlign: "justify",
+        }}
+      >
+        Salem is most known for the infamous 1692 Witch Trials, where mass hysteria led to
+        accusations, trials, and executions of alleged witches. The town’s dark history has
+        shaped its cultural identity and made it a focal point for historical tourism.
+      </p>
+
+      {/* Sightings Section */}
+      <h2 style={{ marginTop: "2rem", fontSize: "1.8rem", fontFamily: "'Playfair Display', serif" }}>
+        Sightings
+      </h2>
+      <p
+        style={{
+          marginTop: "1rem",
+          lineHeight: "2",
+          maxWidth: "900px",
+          fontSize: "1.15rem",
+          color: "#eee",
+          padding: "0 1rem",
+          textAlign: "justify",
+        }}
+      >
+        Visitors and locals report strange occurrences around the town’s historic sites,
+        including ghostly footsteps, shadowy figures, and unexplained cold drafts.
+        October events often feature paranormal tours where people claim to witness spirits.
+      </p>
+
+      {/* Additional Notes (optional) */}
+      <h2 style={{ marginTop: "2rem", fontSize: "1.8rem", fontFamily: "'Playfair Display', serif" }}>
+        Fun Fact
+      </h2>
+      <p
+        style={{
+          marginTop: "1rem",
+          lineHeight: "2",
+          maxWidth: "900px",
+          fontSize: "1.15rem",
+          color: "#eee",
+          padding: "0 1rem",
+          textAlign: "justify",
+        }}
+      >
+        Today, Salem attracts over a million visitors each year for walking tours, candlelit
+        reenactments, museums, and seasonal festivals. The Witch House and Witch Trials Memorial
+        are popular stops for those intrigued by its haunted history.
+      </p>
     </div>
   );
 }
