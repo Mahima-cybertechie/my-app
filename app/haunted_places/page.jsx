@@ -42,6 +42,8 @@ export default function Places(){
     //https://www.vice.com/en/article/the-7-most-haunted-places-on-earth-and-why-we-keep-visiting-them/
   ];
 
+
+
    return (
     <div style={{
         position: "absolute",
