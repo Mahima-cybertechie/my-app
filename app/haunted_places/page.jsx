@@ -45,14 +45,21 @@ export default function Places(){
 
 
    return (
-    <div style={{
-        position: "absolute",
-        top: 0,
-        left: 0,
-        width: "100%",
-        height: "60px",
-        background: "linear-gradient(to bottom, #0f0d1e, #1a142e)",
-      }}>
+    
+    <div
+      style={{
+        minHeight: "100vh",
+        background: "linear-gradient( to bottom, #020617, #020617)",
+        paddingBottom: "4rem",
+      }}
+    >
+      {/* Top bar */}
+      <div
+        style={{
+          height: "60px",
+          background: "linear-gradient(to right, #04214a, #888)",
+        }}
+      />
       <h1 style={{
         textAlign: "center",
         margin: "5rem ",
@@ -60,6 +67,7 @@ export default function Places(){
         marginBottom:"3rem",
         fontSize: 30,
       }}
+      
       >Top 6 Haunted Places</h1>
       <ul   style={{
          listStyle: "none",
