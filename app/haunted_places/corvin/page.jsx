@@ -125,7 +125,7 @@ export default function Corvin() {
 
       {/* Additional Notes (optional) */}
       <h2 style={{ marginTop: "2rem", fontSize: "1.8rem", fontFamily: "'Playfair Display', serif" }}>
-        Additional Info
+        Fun Fact
       </h2>
       <p
         style={{
