@@ -12,8 +12,9 @@ export default function CreepyMusic() {
 
     if (playing) {
       audioRef.current.pause();
+      audioRef.current.currentTime = 0;
     } else {
-      audioRef.current.volume = 0.3;
+      audioRef.current.volume = 0.2;
       audioRef.current.loop = true;
       audioRef.current.play();
     }
@@ -43,7 +44,7 @@ export default function CreepyMusic() {
           zIndex: 9999,
         }}
       >
-        {playing ? "🔊 Music On" : "🔇 Music Off"}
+        {playing ? "🔊 Music On": "🔇 Music Off" }
       </button>
     </>
   );
