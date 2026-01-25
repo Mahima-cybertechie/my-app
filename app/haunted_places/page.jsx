@@ -65,7 +65,7 @@ export default function Places(){
         margin: "5rem ",
         color: "#ffffff",
         marginBottom:"3rem",
-        fontSize: 30,
+        fontSize: 31,
       }}
       
       >Top 6 Haunted Places</h1>
